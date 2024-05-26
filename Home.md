@@ -3,11 +3,11 @@
 Input String ⟶ Tokens ⟶ Abstract Syntax Tree ⟶ Nullable, FirstPos, & LastPos ⟶ FollowPos ⟶ Nodes & Edges
 
 ## Input String
- - User input a regex string
+ - User inputs a regex string
  - Accepted characters only consist of these for now $+$ $|$ $.$ $*$ $($ $)$ $a$ $b$ 
 
 ## Tokens
- - The input string is then augmented, enclosing it with open and closing parenthesis, followed by augmented a concatenation with the EOS marker #
+ - The input string is then enclosed with open and closing parenthesis, which is then augmented with a concatenation with the EOS marker #
 
 ## Abstract Syntax Tree (AST)
  - The token list is then parsed into an abstract syntax tree
