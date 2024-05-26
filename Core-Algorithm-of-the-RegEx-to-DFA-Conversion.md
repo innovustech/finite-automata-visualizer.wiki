@@ -1,4 +1,4 @@
-### Core Algorithm:
+## Overview
 
 Input String ⟶ Tokens ⟶ Abstract Syntax Tree ⟶ Nullable, FirstPos, & LastPos ⟶ FollowPos ⟶ Nodes & Edges
 
