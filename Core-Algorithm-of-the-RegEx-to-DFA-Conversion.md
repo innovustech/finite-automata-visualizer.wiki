@@ -1,4 +1,4 @@
-# Core Algorithm of the RegEx to DFA Conversion
+### Core Algorithm:
 
 Input String ⟶ Tokens ⟶ Abstract Syntax Tree ⟶ Nullable, FirstPos, & LastPos ⟶ FollowPos ⟶ Nodes & Edges
 
