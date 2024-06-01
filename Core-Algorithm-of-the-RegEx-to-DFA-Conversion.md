@@ -1,6 +1,6 @@
 ## Overview
 
-Input String ⟶ Tokens ⟶ Abstract Syntax Tree ⟶ Nullable, FirstPos, & LastPos ⟶ FollowPos ⟶ Nodes & Edges
+Input String ⟶ Tokens ⟶ Abstract Syntax Tree ⟶ AST Functions ⟶ FollowPos ⟶ Nodes & Edges
 
 ## Input String
  - User inputs a regex string
